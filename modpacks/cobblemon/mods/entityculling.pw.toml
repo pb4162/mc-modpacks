@@ -1,13 +1,13 @@
-name = "Entity Culling Fabric/Forge"
-filename = "entityculling-fabric-1.11.3-mc1.21.1.jar"
-side = "both"
+name = "Entity Culling"
+filename = "entityculling-fabric-1.12.3-mc1.21.1.jar"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "5a65a3944e32cc57b73b0f208d15d16fe9df4ed1"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "f08e7df50ca264a45a125df707fa529af95f8bf31f4323a8c7c2c8a739cea93ceabcbcb6c3dc9ffe968a20141a3ca2f6d0cfadc18314cdc165480f231c40b5f0"
 
 [update]
-[update.curseforge]
-file-id = 9100282
-project-id = 448233
+[update.modrinth]
+mod-id = "NNAgCjsB"
+version = "THpz6wLh"
