@@ -59,7 +59,7 @@ steps:
 
         source .env
         echo "PLUGIN_API_KEY=$$(cat .github_token)" >> .release.env
-        echo "PLUGIN_FILES=\"[\"modpacks/$${MODPACK_NAME}/*.{zip,mrpack}\"]\"" >> .release.env
+        echo "PLUGIN_FILES=\"modpacks/$${MODPACK_NAME}/*.zip,modpacks/$${MODPACK_NAME}/*.mrpack\"" >> .release.env
         echo "PLUGIN_TITLE=\"$${MODPACK_NAME} $${MODPACK_VERSION}\"" >> .release.env
         EOF
 
