@@ -46,13 +46,17 @@ steps:
         from_secret: pb_bot_github_private_key_pem
       output_file: .github_token
 
-  - name: release
-    image: woodpeckerci/plugin-release:1.0.0
-    privileged: true
+  - name: release-env
+    image: bash:5.3.20
     commands:
       - |
-        source .env
-        echo PLUGIN_API_KEY="$(cat .github_token)"
-        export PLUGIN_FILES="[\"modpacks/${MODPACK_NAME}/*.{zip,mrpack}\"]"
-        export PLUGIN_TITLE="$${MODPACK_NAME} $${MODPACK_VERSION}"
-      - /bin/plugin-release
+        bash << 'EOF'
+        echo "PLUGIN_API_KEY=$(cat .github_token)" >> .release.env
+        echo "PLUGIN_FILES=\"[\"modpacks/${MODPACK_NAME}/*.{zip,mrpack}\"]\"" >> .release.env
+        echo "PLUGIN_TITLE=\"$${MODPACK_NAME} $${MODPACK_VERSION}\"" >> .release.env
+        EOF
+
+  - name: release
+    image: woodpeckerci/plugin-release:1.0.0
+    settings:
+      env-file: .release.env
