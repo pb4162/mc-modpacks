@@ -28,9 +28,9 @@ steps:
     image: golang:1.27.5-alpine
     commands:
       - go install github.com/packwiz/packwiz@latest
-      - cd "modpacks/${MODPACK_NAME}"
       - |
         source .env &&
+        cd "modpacks/${MODPACK_NAME}"
         packwiz modrinth export -o "${MODPACK_NAME}-{MODPACK_VERSION}.mrpack" &&
         packwiz cuseforge export -s client -o "${MODPACK_NAME}-{MODPACK_VERSION}-client.zip" &&
         packwiz cuseforge export -s server -o "${MODPACK_NAME}-{MODPACK_VERSION}-server.zip"
