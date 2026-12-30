@@ -52,7 +52,7 @@ steps:
     commands:
       - |
         source .env
-        echo PLUGIN_API_KEY="${cat .github_token}"
+        echo PLUGIN_API_KEY="$(cat .github_token)"
         export PLUGIN_FILES="[\"modpacks/${MODPACK_NAME}/*.{zip,mrpack}\"]"
-        export PLUGIN_TITLE="${MODPACK_NAME} {$MODPACK_VERSION}"
+        export PLUGIN_TITLE="${MODPACK_NAME} ${MODPACK_VERSION}"
       - /bin/plugin-release
