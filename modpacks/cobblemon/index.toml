@@ -9851,7 +9851,7 @@ metafile = true
 
 [[files]]
 file = "mods/easyauth.pw.toml"
-hash = "4e0be59d50be4534dba5d38fe581a7db28c7852e760cd0bacb565f1656642ed3"
+hash = "985a013ba46e3bd74803205625fe92a47cee16138db6beddd6c49980e2474ebc"
 metafile = true
 
 [[files]]
