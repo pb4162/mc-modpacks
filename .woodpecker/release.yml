@@ -9,6 +9,8 @@ steps:
     commands:
       - |
         bash << 'EOF'
+        set -eu
+
         echo "Parsing git tag: ${CI_COMMIT_TAG}"
 
         if [[ "$CI_COMMIT_TAG" =~ ^release/(.+)/(.+)$ ]]; then
@@ -29,6 +31,8 @@ steps:
     commands:
       - go install github.com/packwiz/packwiz@latest
       - |
+        set -eu
+
         source .env &&
         cd "modpacks/$${MODPACK_NAME}"
         packwiz modrinth export -o "$${MODPACK_NAME}-$${MODPACK_VERSION}.mrpack" &&
@@ -51,6 +55,8 @@ steps:
     commands:
       - |
         bash << 'EOF'
+        set -eu
+
         source .env
         echo "PLUGIN_API_KEY=$$(cat .github_token)" >> .release.env
         echo "PLUGIN_FILES=\"[\"modpacks/$${MODPACK_NAME}/*.{zip,mrpack}\"]\"" >> .release.env
