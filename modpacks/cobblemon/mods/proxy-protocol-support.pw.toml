@@ -1,0 +1,13 @@
+name = "Proxy Protocol Support"
+filename = "proxy-protocol-support-1.1.0-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/mfONdVnp/versions/pvePrqOz/proxy-protocol-support-1.1.0-fabric.jar"
+hash-format = "sha512"
+hash = "67d067f5dc59924e6f0cd99ced322ab7713777c955baf03b0ef8914ebf2c9c7215965a3c9b55998a8ad43aabcb32f551a580eb37193cf9f634a130cb947e3ac8"
+
+[update]
+[update.modrinth]
+mod-id = "mfONdVnp"
+version = "pvePrqOz"

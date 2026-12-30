@@ -1,0 +1,13 @@
+name = "Balm"
+filename = "balm-fabric-1.21.1-21.0.66.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "37266aadaed39205f4a3844930e76d2eebb866a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8969737
+project-id = 531761

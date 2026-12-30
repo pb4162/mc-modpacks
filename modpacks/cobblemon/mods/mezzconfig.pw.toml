@@ -1,0 +1,13 @@
+name = "MezzConfig"
+filename = "mezz_config-1.21.1-fabric-0.6.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e9351cf60199e3a2db427342f33a18949c0dc67e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9048664
+project-id = 1689768

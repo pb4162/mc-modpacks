@@ -1,0 +1,13 @@
+name = "Advanced Core Info (ACI)"
+filename = "AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "108876770081a1305d8d56f62044ab7c42a67005"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9212277
+project-id = 1661923

@@ -1,0 +1,13 @@
+name = "Let Me Despawn"
+filename = "letmedespawn-fabric-1.21.1-1.26.10.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "88009c8a7c7b79a69c670fd11805d83806b39894"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9218671
+project-id = 663477

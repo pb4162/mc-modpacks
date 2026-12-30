@@ -1,0 +1,13 @@
+name = "BisectHosting Server Integration Menu [FABRIC]"
+filename = "BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b0823565f7b175727b6ec8bbac0c0a61143e023e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9098370
+project-id = 585548

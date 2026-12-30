@@ -1,0 +1,13 @@
+name = "Advanced Loot Info (ALI)"
+filename = "AdvancedLootInfo-fabric-1.21.1-2.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1411e7c72b6ed5cfbf2afdfebac2d9c34192c11c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9212284
+project-id = 1205426
