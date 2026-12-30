@@ -37,7 +37,7 @@ steps:
         cd "modpacks/$${MODPACK_NAME}"
         packwiz modrinth export -o "$${MODPACK_NAME}-$${MODPACK_VERSION}.mrpack" &&
         packwiz curseforge export -s client -o "$${MODPACK_NAME}-$${MODPACK_VERSION}-client.zip" &&
-        packwiz curseforge export -s server -o "$$${MODPACK_NAME}-$${MODPACK_VERSION}-server.zip"
+        packwiz curseforge export -s server -o "$${MODPACK_NAME}-$${MODPACK_VERSION}-server.zip"
 
   - name: app-token
     image: ghcr.io/yyewolf/woodpecker-plugins/github-app-token:1.2.4
