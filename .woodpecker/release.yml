@@ -30,10 +30,10 @@ steps:
       - go install github.com/packwiz/packwiz@latest
       - |
         source .env &&
-        cd "modpacks/${MODPACK_NAME}"
-        packwiz modrinth export -o "${MODPACK_NAME}-{MODPACK_VERSION}.mrpack" &&
-        packwiz cuseforge export -s client -o "${MODPACK_NAME}-{MODPACK_VERSION}-client.zip" &&
-        packwiz cuseforge export -s server -o "${MODPACK_NAME}-{MODPACK_VERSION}-server.zip"
+        cd "modpacks/$${MODPACK_NAME}"
+        packwiz modrinth export -o "$${MODPACK_NAME}-$${MODPACK_VERSION}.mrpack" &&
+        packwiz cuseforge export -s client -o "$${MODPACK_NAME}-$${MODPACK_VERSION}-client.zip" &&
+        packwiz cuseforge export -s server -o "$$${MODPACK_NAME}-$${MODPACK_VERSION}-server.zip"
 
   - name: app-token
     image: ghcr.io/yyewolf/woodpecker-plugins/github-app-token:1.2.4
@@ -54,5 +54,5 @@ steps:
         source .env
         echo PLUGIN_API_KEY="$(cat .github_token)"
         export PLUGIN_FILES="[\"modpacks/${MODPACK_NAME}/*.{zip,mrpack}\"]"
-        export PLUGIN_TITLE="${MODPACK_NAME} ${MODPACK_VERSION}"
+        export PLUGIN_TITLE="$${MODPACK_NAME} $${MODPACK_VERSION}"
       - /bin/plugin-release
